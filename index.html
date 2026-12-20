@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>감평TALK | 감정평가 상담부터 의뢰까지</title>
+<meta name="description" content="감정평가사와 직접 상담하고 의뢰서를 남기는 감평TALK">
+<meta name="theme-color" content="#1f3f86">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<style>
+html,body{margin:0;height:100%;background:#f5f7fb;font-family:-apple-system,"Malgun Gothic",sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:#1f3f86;font-weight:800;font-size:20px}
+#load small{display:block;font-weight:500;font-size:13px;color:#5b6577;margin-top:6px;text-align:center}
+</style>
+</head>
+<body>
+<div id="load"><div>감평TALK<small>불러오는 중입니다…</small></div></div>
+<iframe id="app" title="감평TALK" allow="clipboard-write"
+ src="https://script.google.com/macros/s/AKfycbyZZq0sycu6ySA_pV2WbhA-sYsbWu75uIp6CBRSnhh3ywnlMIxDjP98ZGu0TD7HvruX/exec"></iframe>
+<script>
+document.getElementById('app').addEventListener('load',function(){document.getElementById('load').style.display='none'});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(function(){})}
+</script>
+</body>
+</html>
