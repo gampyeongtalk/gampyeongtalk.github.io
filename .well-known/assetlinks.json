@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gampyeongtalk.app",
+      "sha256_cert_fingerprints": [
+        "71:D6:1C:25:28:AE:63:AF:FE:27:79:71:81:30:FB:DE:7F:37:18:FF:B9:33:7D:99:FC:C9:AE:DE:4A:D0:18:04"
+      ]
+    }
+  }
+]
